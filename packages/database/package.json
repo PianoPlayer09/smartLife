@@ -12,6 +12,7 @@
     "typecheck": "tsc -b --pretty false"
   },
   "dependencies": {
+    "@smartlife/types": "workspace:*",
     "better-sqlite3": "^11.10.0",
     "drizzle-orm": "^0.44.2"
   },

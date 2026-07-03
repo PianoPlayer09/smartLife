@@ -11,6 +11,9 @@
     "lint": "eslint . --max-warnings=0",
     "typecheck": "tsc -b --pretty false"
   },
+  "dependencies": {
+    "@smartlife/types": "workspace:*"
+  },
   "devDependencies": {
     "typescript": "^5.8.3"
   }

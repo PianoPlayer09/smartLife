@@ -11,6 +11,9 @@
     "lint": "eslint . --max-warnings=0",
     "typecheck": "tsc -b --pretty false"
   },
+  "dependencies": {
+    "zod": "^4.1.12"
+  },
   "devDependencies": {
     "typescript": "^5.8.3"
   }
