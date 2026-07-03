@@ -1,0 +1,12 @@
+{
+  "files": [],
+  "references": [
+    { "path": "./tsconfig.node.json" },
+    { "path": "./tsconfig.web.json" },
+    { "path": "../../packages/ai" },
+    { "path": "../../packages/database" },
+    { "path": "../../packages/scheduler" },
+    { "path": "../../packages/types" },
+    { "path": "../../packages/ui" }
+  ]
+}
